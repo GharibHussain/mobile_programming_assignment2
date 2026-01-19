@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MilesToKilometers</string>
+    <string name="miles_to_kilometers">Miles to Kilometers</string>
+    <string name="miles">Miles</string>
+</resources>
